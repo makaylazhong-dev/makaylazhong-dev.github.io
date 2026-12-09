@@ -22,6 +22,7 @@
   video,img{width:100%;display:block;background:#000}
   figcaption{font-size:14px;color:#555;margin-top:6px}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .note{font-size:14px;color:#555;margin-top:16px}
   @media (max-width:700px){.grid{grid-template-columns:1fr}}
 </style>
 </head>
@@ -76,9 +77,17 @@
     </figure>
   </div>
 
-  <h3>Who did what</h3>
-  <p>I conceived the project and did the hands-on work myself. I designed every part in CAD (SolidWorks and Fusion 360), 3D-printed and assembled the robots, prostheses, sensing harness and test rig, and soldered and wired the electronics, with occasional 3D-printing and CAD tips from a makerspace member. I wrote all of the Phase 1 Arduino controllers, designed every experiment, recorded the data, and chose and tested every model.</p>
-  <p>I wrote the first versions of the data logger and the LSTM and used AI coding tools, mainly Claude Code, to debug and revise them. Claude Code wrote much of the later evaluation code to my specifications; I ran every analysis and checked every result.</p>
+  <h3>My role</h3>
+  <ul>
+    <li>Research question and project design</li>
+    <li>CAD (SolidWorks, Fusion 360), 3D printing and assembly of the robots, prostheses, sensing harness and test rig, with occasional 3D-printing and CAD tips from a makerspace member</li>
+    <li>Electronics: soldering and wiring</li>
+    <li>Firmware: all Phase 1 Arduino controllers; first versions of the data logger</li>
+    <li>Experimental design and data collection: five dogs on leash walks, two three-legged dogs</li>
+    <li>Modeling: first LSTM version, model selection, and every analysis run and checked</li>
+  </ul>
+
+  <p class="note">Tools: Arduino (C/C++), ESP32, Python, PyTorch, scikit-learn, Tracker, SolidWorks, Fusion 360. I used Claude Code to debug my code and to implement evaluation scripts to my specifications; I designed, ran and checked every analysis.</p>
 </section>
 
 <section id="kintsugi">
@@ -139,19 +148,15 @@
     </figure>
   </div>
 
-  <h3>Who did what</h3>
-  <p><strong>Me:</strong></p>
-      <ul>
-        <li>Researched kintsugi and ju ci, and practiced repair by hand with Fang Ruihua, Shenzhen representative inheritor of ju ci</li>
-        <li>Decided which repairs the app shows and how each one is previewed</li>
-        <li>Designed the interaction, with advice from Prof. Wanlin Zhang (SUSTech School of Design)</li>
-        <li>Wrote all of the app's historical content; Fang Ruihua endorsed its historical accuracy</li>
-        <li>Tested and debugged the app on the iPad</li>
-      </ul>
-  <p><strong>Claude Code:</strong></p>
-      <ul>
-        <li>Wrote much of the 3D visualization code to my design</li>
-      </ul>
+  <h3>My role</h3>
+  <ul>
+    <li>Research on kintsugi and ju ci, including hands-on repair practice with Fang Ruihua, Shenzhen representative inheritor of ju ci</li>
+    <li>Choice of which repairs the app shows and how each one is previewed</li>
+    <li>Interaction design, with advice from Prof. Wanlin Zhang (SUSTech School of Design)</li>
+    <li>All of the app's historical content; Fang Ruihua endorsed its historical accuracy</li>
+  </ul>
+
+  <p class="note">Tools: Swift, SwiftUI. I used Claude Code to implement much of the 3D visualization to my design, and tested and debugged it on iPad.</p>
 </section>
 </div>
 </body>
