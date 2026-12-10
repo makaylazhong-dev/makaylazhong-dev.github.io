@@ -32,6 +32,7 @@
 <header>
   <h1>Makayla Zhong</h1>
   <p>Gait sensing and control for assistive robotics</p>
+  <p>On this page: <a href="#prosthesis">Active Canine Prosthesis</a> and <a href="#kintsugi">Digital Kintsugi and Ju Ci Repair App</a></p>
 </header>
 
 <section id="prosthesis">
@@ -44,12 +45,12 @@
   </figure>
 
   <h3>Why I built it</h3>
-  <p>Most prostheses for dogs are passive: a rigid post with no joints or motor, so it cannot adjust to walking, trotting or turning. I am building an active prosthesis that predicts the missing leg's joint angles from motion sensors on the other three legs and drives its joint servos to match. No prosthesis has been tested on a live dog yet; all controller testing has been on mechanical platforms.</p>
+  <p>Most prostheses for dogs are passive: a rigid post with no joints or motor, so it cannot adjust to walking, trotting or turning. I am building an active prosthesis that predicts the missing leg's segment angles from motion sensors on the other three legs and drives its joint servos to match. No prosthesis has been tested on a live dog yet; all controller testing has been on mechanical platforms.</p>
 
   <h3>How the project developed</h3>
   <ul>
     <li><strong>Phase 1 (2024–25), rules from observation.</strong> I extracted joint angles from treadmill video in Tracker, built a four-legged robot that replays them, and replaced one hind leg with a servo-driven prosthesis. Because diagonal legs land together, an IMU on the opposite front leg tells the controller when to swing and when to stand. Against no prosthesis and three rigid designs, only the active leg kept the diagonal legs in sync.</li>
-    <li><strong>Phase 2 (2025–26), learning from real gait.</strong> Rules failed when a dog turned or changed speed, so I built a harness of eight IMUs on an ESP32, recorded five dogs, and trained a two-layer LSTM on 30-frame windows of the other three legs' IMU signals to predict a front leg's shoulder and elbow angles. I also built a rig that moves a canine skeleton through recorded gait while the model drives the prosthesis servos in real time.</li>
+    <li><strong>Phase 2 (2025–26), learning from real gait.</strong> Rules failed when a dog turned or changed speed, so I built a harness of eight IMUs on an ESP32, recorded five dogs, and trained a two-layer LSTM on 30-frame windows of the other three legs' IMU signals to predict a front leg's upper and lower segment angles. I also built a rig that moves a canine skeleton through recorded gait while the model drives the prosthesis servos in real time.</li>
     <li><strong>Phase 3 (Sept 2026–present), designing for amputees.</strong> Accuracy falls after the harness is refitted (RMSE from about 6° to about 11°). The evidence points to sensors rotating around the leg, which a standing calibration cannot detect, so my next step is a calibration that estimates each segment's rotation axis from a few walking strides. I have also recorded gait from two three-legged dogs.</li>
   </ul>
 
